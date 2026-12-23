@@ -24,4 +24,6 @@ Major changes in this updated 2026 version include:
 
 4)Blink-interval feature extraction: Blink-interval-related features are calculated using the non-blink intervals between the first and last detected blink, excluding incomplete intervals at the beginning and end of the recording.
 
+5)Segment extraction: how it is possible to add start_frame and end_frame to extract blinks from specific areas of interests.
+
 Lastly, the number of blinks detected at 30 fps and the parameters used to extract blinks are the same as the previous version of this algorithm. 
