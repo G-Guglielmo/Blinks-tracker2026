@@ -4,12 +4,12 @@ An algorithm to detect human eyeblinks-related features remotely
 
 This repository cointains a version updated to 2026 of the code issued in 2023 to tracks blinks using eye aspect ratio extracted from videos
 
-This repository contains:
-
-This repository contains:
+More specifically, in this repository you will find:
 
 1.A Jupyter Notebook demonstrating how to extract Eye Aspect Ratio (EAR) from videos and calculate blink-related features using the implemented functions.
+
 2.A test file (EAR_test_2.csv) to test and visualise the extraction of blink-related features.
+
 3.A Python file (.py) containing all the functions required to extract blink-related features.
 
 When using this code please refer to the following article: "Guglielmo, G., Klincewicz, M., Huis in 't Veld, E., Spronck, P. Tracking Early Differences in Tetris Performance using Eye Aspect Ratio Extracted Blinks. (2023). IEEE Transactions on Games"
