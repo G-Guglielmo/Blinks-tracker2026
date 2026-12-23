@@ -27,3 +27,7 @@ Major changes in this updated 2026 version include:
 5)Segment extraction: now it is possible to add start_frame and end_frame to extract blinks from specific areas of interests.
 
 Lastly, the number of blinks detected at 30 fps and the parameters used to extract blinks are the same as the previous version of this algorithm. 
+
+The algorithm is implemented using the following versions of these python libraries:
+
+OpenCV: 4.10.0.84, CVZone: 2.0.0, NumPy: 2.5.5, Pandas: 3.1.2, Matplotlib: 3.11.2, Scikit-learn: 1.10.0, More-itertools:10.1.0, SciPy: 1.18.1
